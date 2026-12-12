@@ -1,5 +1,7 @@
 # Chordal Vertex Deletion separates two transfer principles
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120743.svg)](https://doi.org/10.5281/zenodo.25120743)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.25.0-4B5563)](lean/lean-toolchain)
 
 **Research note.** The answer to [Dagstuhl 25041, §4.3](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue01/25041/html/DagRep.15.1.105/DagRep.15.1.105.html) is **yes**. On any hereditary class, Chordal Vertex Deletion is polynomial-time solvable if it is polynomial-time solvable on its connected members that are complete or have no simplicial vertex. In contrast, it is NP-hard on a hereditary class whose only connected atoms are cliques and chordless four-cycles.
