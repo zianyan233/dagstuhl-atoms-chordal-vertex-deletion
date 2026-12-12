@@ -2,7 +2,7 @@
 
 **Answer: yes.** This note addresses [Dagstuhl Seminar 25041, §4.3, p. 116](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue01/25041/html/DagRep.15.1.105/DagRep.15.1.105.html), proposed by Konrad Dabrowski, joint work with Karl Boddy and Daniël Paulusma. For background about the 27 obstruction families, see their [CIAC 2025 paper](https://doi.org/10.1007/978-3-031-92935-9_19).
 
-All graphs are finite, simple and undirected. For a hereditary class $\mathcal G$, write $\mathcal A(\mathcal G)$ for its connected graphs with no clique cut-set, and $\mathcal S(\mathcal G)$ for its connected graphs that are complete or have no simplicial vertex. A vertex is simplicial when its open neighbourhood is a clique. A clique cut-set is a clique whose removal disconnects the graph.
+All graphs are finite, simple and undirected. For a hereditary class $\mathcal G$, write $\mathcal A(\mathcal G)$ for its connected graphs with no clique cut-set, and $\mathcal S(\mathcal G)$ for its connected graphs that are complete or have no simplicial vertex. A vertex is simplicial when its open neighbourhood is a clique. A clique cut-set is a clique whose removal disconnects the graph. Algorithms on a graph class are meant on promise inputs, as is standard; the universal claim does not require recognizing arbitrary hereditary classes.
 
 **Theorem.** Take the established, unweighted **Chordal Vertex Deletion** problem, abbreviated CVD. Given a graph $G$ and a nonnegative integer $k$, decide whether deleting at most $k$ vertices makes $G$ chordal.
 

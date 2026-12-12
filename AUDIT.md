@@ -1,0 +1,11 @@
+# Scope and verification of the two transfer claims
+
+Review of [80589a6](https://github.com/zianyan233/dagstuhl-atoms-chordal-vertex-deletion/commit/80589a6729c963ca49b0998fae72282769cf1b68) against [Dagstuhl 25041, §4.3](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue01/25041/DagRep.15.1.105/DagRep.15.1.105.pdf#page=12). Line numbers refer to [the written proof](paper/proof.md) and [the Lean source](lean/Atoms.lean).
+
+1. **Problem and scope** (proof 5–12, 43). Inputs are promised to lie in the stated class. The optional recognition algorithm concerns the witness class only. The question asks for NP-hardness, not a proof that P differs from NP.
+2. **Definitions** (Lean 13–23, proof 47). Deleting ambient vertices outside the induced subgraph has no effect; intersecting a deletion set with the subgraph never increases its size. The proof relates the simplicial elimination criterion to absence of induced cycles of length at least four.
+3. **Universal transfer** (Lean 34–89, 126–184; proof 16–23). Peeling preserves the optimum, and optima add across components. The terminal orders sum to at most $n$; there are at most $n$ nonempty components. Thus at most $2n$ decision calls suffice, including the zero budgets. The empty remainder costs zero. The converse is restriction.
+4. **Hardness** (Lean 186–213, 297–341; proof 27–39). Each edge of a simple input graph has distinct endpoints, as required by the budget equivalence. Each private deletion projects to an endpoint without increasing cardinality. This gives $\delta(T(H))=\tau(H)$ with $|V(H)|+2|E(H)|$ vertices.
+5. **Every induced atom** (Lean 344–435; proof 41). Taking the empty clique tests connectedness. Quantification over every surviving vertex set covers the hereditary closure up to isomorphism. The decision rule is completeness or $k\ge1$, without needing a description of the lift.
+
+The pinned Lean 4.25.0 build reported only the three standard axioms for all nine declarations. Both Python checks passed. The [verification log](verification/lean-check.txt) covers the graph lemmas and finite checks; the complexity argument, chordality equivalence and external Vertex Cover hardness are not formalized in Lean. This is a self-audit, not peer review.
