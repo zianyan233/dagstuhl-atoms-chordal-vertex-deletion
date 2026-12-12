@@ -1,0 +1,11 @@
+{
+  "verification": "PASS",
+  "simple_graphs_n_le_6": 33868,
+  "simplicial_deletions": 78681,
+  "nontrivial_component_splits": 6391,
+  "base_graphs_n_le_4": 76,
+  "induced_subsets": 251023,
+  "connected_atoms": 2253,
+  "nonclique_atoms": 205,
+  "holes_in_full_graphs": 205
+}

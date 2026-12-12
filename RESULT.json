@@ -1,0 +1,32 @@
+{
+  "status": "SOLVED",
+  "headline": "Yes: Chordal Vertex Deletion separates the two transfer properties in Dagstuhl 25041 §4.3.",
+  "theorems": [
+    "For every finite graph, simplicial peeling and component separation preserve CVD via a sum of optima over connected induced subgraphs with no simplicial vertex, of total order at most the input order.",
+    "For each simple graph H, make V(H) a clique and add one private 3-edge path between the endpoints of each input edge. For all budgets k, the lifted graph has a chordal deletion set of size at most k iff H has a vertex cover of size at most k.",
+    "In the hereditary closure of these lifts every connected atom is complete or exactly a C4. Its CVD optimum is respectively 0 or 1."
+  ],
+  "lean_files": [
+    "lean/Atoms.lean"
+  ],
+  "verify_cmd": "bash verification/verify.sh /path/to/prebuilt/mathlib4",
+  "verification": {
+    "lean": "4.25.0",
+    "mathlib": "1ccd71f89cbbd82ae7d097723ce1722ca7b01c33",
+    "compiled": true,
+    "exit_code": 0,
+    "axiom_log": "verification/lean-check.txt",
+    "checked_declarations": 9,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "python": "python3 verification/verify.py",
+    "python_results": "verification/verify.json",
+    "scope": "Lean verifies the graph-theoretic core including the oracle-size and cost identities. Complexity accounting, standard Vertex Cover hardness, equivalence of chordal characterizations and the literature check are in the written argument."
+  },
+  "source": "https://doi.org/10.4230/DagRep.15.1.105",
+  "priority": "No same-answer paper or repository located by the recorded search. This is not a guarantee of priority.",
+  "proof": "paper/proof.md"
+}

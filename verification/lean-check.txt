@@ -1,0 +1,24 @@
+Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)
+Compiling Atoms.lean
+'Atoms.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.cvd_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.cost_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.reduce_to_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.chordal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.vc_iff_cvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.atom_no_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.atom_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atoms.cvd_on_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 Lean modules, 9 axiom reports. Exit code 0.
+{
+  "verification": "PASS",
+  "simple_graphs_n_le_6": 33868,
+  "simplicial_deletions": 78681,
+  "nontrivial_component_splits": 6391,
+  "base_graphs_n_le_4": 76,
+  "induced_subsets": 251023,
+  "connected_atoms": 2253,
+  "nonclique_atoms": 205,
+  "holes_in_full_graphs": 205
+}
+PASS: exact minimum CVD equals minimum VC on all 75 nonempty labelled orders 1–4
